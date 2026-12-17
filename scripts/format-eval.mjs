@@ -38,7 +38,7 @@ import { rolesPayload } from '../server/prompts.js';
 import { checkGold, selectChapters } from './roles-eval.mjs';
 import { costOf, createCallRules, createCallSettings, createGatewayCall, readCaseFile, readCatalog, table } from './generality.mjs';
 
-const DEFAULT_MODEL = 'deepseek-v4.1-flash-1017';
+const DEFAULT_MODEL = 'deepseek-v4.1-flash-1214';
 const DEFAULT_FOLDER = fileURLToPath(new URL('../../manuscript-desk-guidelines', import.meta.url));
 const DEFAULT_MAP = fileURLToPath(new URL('../docs/eval/brill-style-map.json', import.meta.url));
 

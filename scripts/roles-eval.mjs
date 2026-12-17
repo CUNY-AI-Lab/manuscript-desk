@@ -33,7 +33,7 @@ import { DOC_TYPES } from '../lib/rules/schema.js';
 import { rolesPayload, rolesPrompt } from '../server/prompts.js';
 import { costOf, createGatewayCall, readCatalog, table } from './generality.mjs';
 
-const DEFAULT_MODEL = 'deepseek-v4.1-flash-1017';
+const DEFAULT_MODEL = 'deepseek-v4.1-flash-1214';
 const DEFAULT_FOLDER = fileURLToPath(new URL('../../manuscript-desk-guidelines', import.meta.url));
 // Paragraphs before a measured chapter that are labelled too (and not scored), so the chapter does
 // not begin exactly where a passage begins, as it would not in a whole manuscript.

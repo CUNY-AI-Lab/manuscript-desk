@@ -45,7 +45,7 @@ import { JUDGE_THINKING, judgePayload, rangesPayload, termsPayload } from '../se
 import { modelControls } from '../server/model.js';
 import { costOf, createGatewayCall, readCatalog, table } from './generality.mjs';
 
-const DEFAULT_MODEL = 'deepseek-v4.1-flash-1017';
+const DEFAULT_MODEL = 'deepseek-v4.1-flash-1214';
 const DEFAULT_FOLDER = fileURLToPath(new URL('../../manuscript-desk-guidelines', import.meta.url));
 const DEFAULT_BOOK_INDEX = fileURLToPath(new URL('../../book-index', import.meta.url));
 const STEPS = ['match', 'ranges', 'judge', 'subentries', 'terms'];
