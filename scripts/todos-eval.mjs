@@ -44,7 +44,7 @@ import { checkGold } from './roles-eval.mjs';
 import { costOf, createGatewayCall, readCatalog, table } from './generality.mjs';
 
 const DEFAULT_FOLDER = fileURLToPath(new URL('../../manuscript-desk-guidelines', import.meta.url));
-const DEFAULT_MODEL = 'deepseek-v4.1-flash-1017';
+const DEFAULT_MODEL = 'deepseek-v4.1-flash-1214';
 export const CLASSES = ['structure', 'reading', 'human'];
 // How far a finding may sit from the comment's paragraph, in paragraphs with text.
 export const NEAR = 2;

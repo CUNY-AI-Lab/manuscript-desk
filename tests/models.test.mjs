@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { MODEL, UNAVAILABLE } from '../lib/calls/model.js';
 import { checkModel } from '../web/shared/models.js';
 
-test('the tool uses one model, deepseek-v4.1-flash-1017', () => {
-  assert.equal(MODEL, 'deepseek-v4.1-flash-1017');
+test('the tool uses one model, deepseek-v4.1-flash-1214', () => {
+  assert.equal(MODEL, 'deepseek-v4.1-flash-1214');
   assert.match(UNAVAILABLE, /unavailable for now/u);
   assert.doesNotMatch(UNAVAILABLE, /another model|choose/iu, 'no substitute is offered');
 });
