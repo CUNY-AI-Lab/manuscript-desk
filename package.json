@@ -24,7 +24,7 @@
     "@cuny-ai-lab/cail-client": "6.3.0",
     "@cuny-ai-lab/cail-identity": "5.2.6",
     "fflate": "0.8.3",
-    "mammoth": "1.11.0",
+    "mammoth": "1.12.3",
     "saxes": "6.0.0"
   },
   "devDependencies": {
